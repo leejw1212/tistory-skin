@@ -9,9 +9,9 @@ tech/
   images/                 커버·본문 사진 (jsDelivr 로 불러옴 — main 에 있어야 보입니다)
 ```
 
-발행: `node tools/publish-tistory.mjs --state tistory-state.json --dir tech --only <폴더>`
+발행: `node tools/publish-tistory.mjs --state tistory-state.json --dir tech --only <폴더>` (집 윈도우 PC는 Chromium 압축 해제가 백신에 막혀 `--channel msedge` 를 붙임)
 (손으로 할 때는 `migrated/README.md` 의 "손으로 발행할 때" 와 같습니다.)
 
 | 글 | 카테고리 | 티스토리 주소 |
 |---|---|---|
-| [MCP Gateway & Registry 사용법](2026-12-01-mcp-gateway-registry/post.md) | 기술 > AI·에이전트 | |
+| [MCP Gateway & Registry 사용법](2026-12-01-mcp-gateway-registry/post.md) | 기술 > AI·에이전트 | https://jjoyling.tistory.com/262 |
