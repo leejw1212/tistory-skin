@@ -1,0 +1,19 @@
+{
+  "title": "MCP Gateway & Registry 사용법 — MCP 서버를 입구 하나로 모으고 Claude Code 연결까지",
+  "category": "기술/AI·에이전트",
+  "tags": [
+    "MCP",
+    "MCP Gateway",
+    "MCP Registry",
+    "AWS",
+    "Claude Code",
+    "AI 에이전트",
+    "입문"
+  ],
+  "excerpt": "AWS 오픈소스 블로그가 소개한 MCP Gateway & Registry 는 흩어진 MCP 서버를 게이트웨이 하나로 모으고 레지스트리로 관리하게 해 주는 오픈소스다. Docker 로 띄우기, MCP 서버 등록, 동작 확인, Claude Code·Cursor 연결까지 기본 사용법을 정리했다.",
+  "wp_url": "",
+  "wp_date": "",
+  "tistory_url": "",
+  "planned_date": "",
+  "thumbnail": "tech/images/mcp-gateway-registry-cover.jpg"
+}
