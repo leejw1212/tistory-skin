@@ -15,3 +15,4 @@ tech/
 | 글 | 카테고리 | 티스토리 주소 |
 |---|---|---|
 | [MCP Gateway & Registry 사용법](2026-12-01-mcp-gateway-registry/post.md) | 기술 > AI·에이전트 | https://jjoyling.tistory.com/262 |
+| [Artificial Analysis 오픈웨이트 모델 비교](2026-12-07-artificial-analysis-open-weights/post.md) | 기술 > AI·에이전트 | (발행 전) |
